@@ -13,6 +13,9 @@ Mainnet : `https://trade.dydx.exchange`
 <img width="359" alt="signatures1" src="https://user-images.githubusercontent.com/57611745/168796702-96821c72-7095-4a57-9556-647893abddcb.png">
 <img width="360" alt="signatures2" src="https://user-images.githubusercontent.com/57611745/168796722-0473c429-b249-4cdc-8a3b-4c94e5c83449.png">
 
+3. The connection is disconnected by clicking the Exit button next to the address.
+<img width="306" alt="logout" src="https://user-images.githubusercontent.com/57611745/168797505-a7e32b12-7792-4a78-b9ee-4063abc8f3df.png">
+
 
 ### :memo:Market Order
 
