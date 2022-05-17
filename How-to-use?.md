@@ -42,10 +42,24 @@ It is also possible to enter the USD conversion.
 Clicking the Close button reflects the current position amount.
 
 #### Auto Mode?
+This mode calculates the limit price from the bestPrice and places an order.  
+`BuyPrice = BestBid - SelectSpread `  
+`SellPrice = BestAsk + SelectSpread `  
+
+If you do not choose automode, you can set your own price.　  
+<img width="297" alt="not_automode" src="https://user-images.githubusercontent.com/57611745/168842621-3905ea5c-43a7-467d-93c3-2d20ebe3b689.png">
 
 #### PostOnly?
+This is a limit order only.　　
+If the order is to be a market order, it will be cancelled.　　
 
 #### Expiration?
+<img width="298" alt="expiration" src="https://user-images.githubusercontent.com/57611745/168843543-889ea6d5-7d3a-462e-b9e8-0a36362f5c04.png">  
+
+You can set an expiration date for your order.  
+Units can be selected from second, minute, hour, day, and month.  
+Please select 60 seconds or more.  
+(Actually, add a few seconds to account for the time it takes for the order to reach the server.)  
 
 ### :memo:Check positions
 
