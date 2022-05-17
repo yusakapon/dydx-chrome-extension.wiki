@@ -82,11 +82,17 @@ Clicking on the pen symbol on an order puts you in the Edit Order mode, where yo
 Check mark to confirm, cross mark to cancel.
 
 ### :memo:Cancel order
+<img width="302" alt="cancel_orders" src="https://user-images.githubusercontent.com/57611745/168850045-119dc0bd-05f9-4a56-8a52-797fda324f8d.png">
 
 #### Cancel one order
+Click on the cross mark of each order to cancel that order.
 
 #### Cancel one currency orders
+When All Markets is **not checked**, clicking Cancel All will cancel only the order for the currently selected currency.  
+In other words, it cancels the currently displayed order.  
 
 #### Cancel all currency orders
+When All Markets is **checked**, clicking Cancel All will cancel orders in all currencies.  
+In other words, it cancels the currently displayed order.
 
 ### :memo:Change Currency
