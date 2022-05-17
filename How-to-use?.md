@@ -62,10 +62,24 @@ Please select 60 seconds or more.
 (Actually, add a few seconds to account for the time it takes for the order to reach the server.)  
 
 ### :memo:Check positions
+<img width="309" alt="positions" src="https://user-images.githubusercontent.com/57611745/168845552-0a744c7d-30c4-46c4-a4d0-c707ce0e84a5.png">
+
+You can check your positions in TradeInfo.  
+If All Markets is checked, orders for all markets are displayed.  
+Otherwise, the currently selected market position are displayed.  
 
 ### :memo:Check orders
+<img width="302" alt="orders" src="https://user-images.githubusercontent.com/57611745/168847014-de5cd996-07e0-4e0f-ab56-c33d07293ccd.png">
+
+Below the positions, the order status is displayed.  
+If All Markets is checked, orders for all markets are displayed.  
+Otherwise, the currently selected market orders are displayed.  
 
 ### :memo:Update order
+<img width="302" alt="orders" src="https://user-images.githubusercontent.com/57611745/168848013-74d75ebd-3d99-448b-9791-a98d3de2f0a0.png">
+
+Clicking on the pen symbol on an order puts you in the Edit Order mode, where you can edit the price.  
+Check mark to confirm, cross mark to cancel.
 
 ### :memo:Cancel order
 
