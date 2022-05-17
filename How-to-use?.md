@@ -6,34 +6,46 @@ Mainnet : `https://trade.dydx.exchange`
 :warning:It is recommended to check the operation on a testnet before using it on the mainnet.
 
 ### :memo:Connect & Disconnect
-1. The extension is activated when you move to the trade page.  
+The extension is activated when you move to the trade page.  
 <img width="311" alt="connect_wallet" src="https://user-images.githubusercontent.com/57611745/168796401-86aecddd-5ff7-42d9-a887-ef52ab154e23.png">
 
-2. The connection is made by executing two signatures.
+
+The connection is made by executing two signatures.  
 <img width="359" alt="signatures1" src="https://user-images.githubusercontent.com/57611745/168796702-96821c72-7095-4a57-9556-647893abddcb.png">
 <img width="360" alt="signatures2" src="https://user-images.githubusercontent.com/57611745/168796722-0473c429-b249-4cdc-8a3b-4c94e5c83449.png">
 
-3. The connection is disconnected by clicking the Exit button next to the address.
+
+The connection is disconnected by clicking the Exit button next to the address.  
 <img width="306" alt="logout" src="https://user-images.githubusercontent.com/57611745/168797505-a7e32b12-7792-4a78-b9ee-4063abc8f3df.png">
 
 
 ### :memo:Market Order
+<img width="305" alt="market_order" src="https://user-images.githubusercontent.com/57611745/168798848-952e095d-fe5c-4ad1-8777-3c9fa33b4428.png">
 
-##### Amount?
+#### Amount?
+Amount is the amount to be ordered.  
+Click on a number to add that quantity.  
+It is also possible to enter the USD conversion.
 
-##### Close?
+#### Close Button?
+Clicking the Close button reflects the current position amount.
 
 ### :memo:Limit Order
+<img width="307" alt="limit_order" src="https://user-images.githubusercontent.com/57611745/168800164-84fcb97f-7df8-497b-9041-9e5cd7f97175.png">
 
-##### Amount?
+#### Amount?
+Amount is the amount to be ordered.  
+Click on a number to add that quantity.  
+It is also possible to enter the USD conversion.
 
-#### Close?
+#### Close Button?
+Clicking the Close button reflects the current position amount.
 
-##### Auto Mode?
+#### Auto Mode?
 
-##### PostOnly?
+#### PostOnly?
 
-##### Expiration?
+#### Expiration?
 
 ### :memo:Check positions
 
@@ -43,10 +55,10 @@ Mainnet : `https://trade.dydx.exchange`
 
 ### :memo:Cancel order
 
-##### Cancel one order
+#### Cancel one order
 
-##### Cancel one currency orders
+#### Cancel one currency orders
 
-##### Cancel all currency orders
+#### Cancel all currency orders
 
 ### :memo:Change Currency
